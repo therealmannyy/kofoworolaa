@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>An Emerald Eden</title>
+</head>
+<body data-step="1">
+
+<div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+
+<div id="lock-screen" class="lock-screen">
+<div class="lock-card">
+<h2>Welcome to the Garden</h2>
+<p>Hint: your name</p>
+<input id="passwordInput" type="password" placeholder="Enter password"/>
+<button onclick="checkPassword()">Enter</button>
+<p id="error"></p>
+</div>
+</div>
+
+<div class="card">
+<h1 class="romantic-name">Kofoworola</h1>
+<p>Hello 💕<br>Take one deep breath and step inside.</p>
+<button class="button" onclick="startJourney()">Enter the Garden</button>
+</div>
+
+<audio id="music" src="music.mp3" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>

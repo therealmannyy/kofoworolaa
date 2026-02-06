@@ -1,0 +1,78 @@
+
+body{
+margin:0;
+font-family:'Playfair Display',serif;
+background:radial-gradient(circle,#0a5c44,#04291f);
+color:white;
+transition:opacity .5s;
+overflow:hidden;
+}
+
+.card{
+background:rgba(0,0,0,.45);
+padding:40px;
+border-radius:20px;
+width:90%;
+max-width:500px;
+margin:auto;
+margin-top:80px;
+text-align:center;
+backdrop-filter:blur(10px);
+}
+
+.button{
+padding:12px 25px;
+border:1px solid #8fffd4;
+background:transparent;
+color:white;
+border-radius:30px;
+cursor:pointer;
+margin:5px;
+}
+
+.button:hover{box-shadow:0 0 12px #8fffd4;}
+
+.romantic-name{
+font-size:3.2rem;
+font-family:'Pinyon Script',cursive;
+}
+
+.lock-screen{
+position:fixed;
+width:100%;
+height:100%;
+background:#04291f;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.lock-card{background:#063;padding:25px;border-radius:12px;text-align:center;}
+
+.progress{
+position:fixed;
+top:0;
+left:0;
+height:6px;
+width:100%;
+background:rgba(255,255,255,.1);
+}
+
+.progress-fill{
+height:100%;
+width:0%;
+background:#8fffd4;
+transition:width .6s ease;
+}
+
+.secret-heart{
+position:fixed;
+font-size:24px;
+pointer-events:none;
+animation:floatUp 1.6s forwards;
+}
+
+@keyframes floatUp{
+to{transform:translateY(-200px) scale(1.6);opacity:0;}
+}
